@@ -1,11 +1,11 @@
 {
     "id": "F5160E42",
-    "path": null,
-    "project_path": null,
+    "path": "~/research project/bayesian statistics/bayesian_fake_news_simulation.R",
+    "project_path": "bayesian_fake_news_simulation.R",
     "type": "r_source",
-    "hash": "0",
+    "hash": "1050734445",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1796096889969.0,
     "source_on_save": false,
     "relative_order": 2,
@@ -17,11 +17,11 @@
         "scrollLine": "76"
     },
     "folds": "",
-    "lastKnownWriteTime": 8462954442816712297,
-    "encoding": "",
+    "lastKnownWriteTime": 1796105515,
+    "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796104569615,
+    "last_content_update": 1796105515998,
     "read_only": false,
     "read_only_alternatives": []
 }
